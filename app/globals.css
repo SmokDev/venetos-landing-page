@@ -1,44 +1,42 @@
 @import "tailwindcss";
 
 :root {
-	--oxford: #221f20;
+	@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap");
+	--oxford: #1d1d1d;
 	--ocre: #ffe6ca;
 	--orange: #eb612e;
 }
 
 @utility oxford {
 	--base: var(--oxford);
-	--base-foreground: var(--ocre);
+	--foreground: var(--ocre);
 	--accent: var(--orange);
 	--accent-foreground: var(--ocre);
 }
 
 @utility ocre {
 	--base: var(--ocre);
-	--base-foreground: var(--oxford);
+	--foreground: var(--oxford);
 	--accent: var(--orange);
 	--accent-foreground: var(--ocre);
 }
 
 @utility orange {
 	--base: var(--orange);
-	--base-foreground: var(--ocre);
+	--foreground: var(--ocre);
 	--accent: var(--oxford);
 	--accent-foreground: var(--ocre);
 }
 
 @utility solid {
 	background-color: var(--base);
-	color: var(--base-foreground);
+	color: var(----color-foreground);
 }
 
 @theme inline {
 	--color-base: var(--base);
-	--color-foreground: var(--base-foreground);
+	--color-foreground: var(--foreground);
 	--color-accent: var(--accent);
 	--color-accent-foreground: var(--accent-foreground);
-}
-
-body {
-	@apply solid;
+	--font-raleway: "Raleway", sans-serif;
 }
