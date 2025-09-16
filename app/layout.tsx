@@ -13,7 +13,9 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang="es">
-			<body>{children}</body>
+			<body className="font-raleway bg-base text-foreground oxford">
+				{children}
+			</body>
 		</html>
 	);
 }
