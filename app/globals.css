@@ -1,10 +1,16 @@
 @import "tailwindcss";
 
+* {
+	box-sizing: border-box;
+}
+
 :root {
 	@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap");
 	--oxford: #1d1d1d;
 	--ocre: #ffe6ca;
 	--orange: #eb612e;
+	--header-height: 70px;
+	--body-padding: 10px;
 }
 
 @utility oxford {
@@ -42,10 +48,4 @@
 	--color-accent: var(--accent);
 	--color-accent-foreground: var(--accent-foreground);
 	--font-raleway: "Raleway", sans-serif;
-}
-
-* {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
 }

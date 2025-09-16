@@ -13,7 +13,17 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang="es">
-			<body className="font-raleway bg-base text-foreground oxford">
+			<body
+				className="
+					font-raleway
+					bg-base
+					text-foreground
+					ocre
+					px-[var(--body-padding)]
+					pb-[var(--header-height)]
+					pt-[var(--body-padding)]
+				"
+			>
 				{children}
 			</body>
 		</html>
