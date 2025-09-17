@@ -1,4 +1,4 @@
-export default function Illustration() {
+export default function Illustration(props: React.SVGProps<SVGSVGElement>) {
 	return (
 		<svg
 			width="100%"
@@ -8,6 +8,7 @@ export default function Illustration() {
 			xmlns="http://www.w3.org/2000/svg"
 			xmlSpace="preserve"
 			xmlnsXlink="http://www.w3.org/1999/xlink"
+			{...props}
 		>
 			<g transform="matrix(1,0,0,1,-5921.39,-5941.63)">
 				<g

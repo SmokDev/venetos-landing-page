@@ -1,4 +1,4 @@
-export default function Mark() {
+export default function Mark(props: React.SVGProps<SVGSVGElement>) {
 	return (
 		<svg
 			width="100%"
@@ -8,6 +8,7 @@ export default function Mark() {
 			xmlns="http://www.w3.org/2000/svg"
 			xmlSpace="preserve"
 			xmlnsXlink="http://www.w3.org/1999/xlink"
+			{...props}
 		>
 			<g transform="matrix(1,0,0,1,-2230.08,-194.009)">
 				<g id="Positivo" transform="matrix(1.834,0,0,0.833065,2230.08,194.009)">
