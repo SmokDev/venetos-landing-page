@@ -6,6 +6,15 @@ import Serv from "./serv";
 import Start from "./start";
 import Location from "./location";
 
+import type { Metadata } from "next";
+
+import "./globals.css";
+
+export const metadata: Metadata = {
+	title: "Veneto's Pizza",
+	description: "El exquisito sabor italiano",
+};
+
 export default function HomePage() {
 	const links = {
 		left: [
@@ -19,14 +28,18 @@ export default function HomePage() {
 		],
 	};
 	return (
-		<main className="flex flex-col items-center justify-center">
-			<Layout links={links}>
-				<Start />
-				<About />
-				<Menu />
-				<Serv />
-				<Location />
-			</Layout>
-		</main>
+		<html lang="es">
+			<body>
+				<Layout links={links}>
+					<main className="flex flex-col items-center justify-center">
+						<Start />
+						<About />
+						<Menu />
+						<Serv />
+						<Location />
+					</main>
+				</Layout>
+			</body>
+		</html>
 	);
 }
