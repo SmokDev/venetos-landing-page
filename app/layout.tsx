@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
 import Illustration from "@/components/illustration";
+import Footer from "@/components/footer";
 
 export const metadata: Metadata = {
 	title: "Veneto's Pizza",
@@ -75,6 +76,7 @@ export default function RootLayout({
 					</nav>
 				</header>
 				{children}
+				<Footer />
 			</body>
 		</html>
 	);
