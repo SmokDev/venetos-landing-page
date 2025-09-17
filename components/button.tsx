@@ -17,7 +17,7 @@ export default function Button({
 	return (
 		<Link href={to}>
 			<button
-				className={`py-2.5 px-5 flex items-center justify-center gap-2.5 text-foreground hover:bg-accent hover:text-accent-foreground cursor-pointer ${className}`}
+				className={`${className} py-2.5 px-5 flex items-center uppercase justify-center gap-2.5 text-foreground hover:bg-accent hover:text-accent-foreground cursor-pointer`}
 				{...rest}
 			>
 				<span className="flex-grow">{children}</span>
