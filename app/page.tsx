@@ -1,5 +1,6 @@
 import About from "./about";
 import Menu from "./menu";
+import Serv from "./serv";
 import Start from "./start";
 
 export default function HomePage() {
@@ -8,6 +9,7 @@ export default function HomePage() {
 			<Start />
 			<About />
 			<Menu />
+			<Serv />
 		</main>
 	);
 }
