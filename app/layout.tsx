@@ -48,7 +48,7 @@ export default function RootLayout({
 			>
 				<div className="fixed top-0 left-0 right-0 z-10 w-full h-[var(--body-padding)] bg-base"></div>
 				<header
-					className={`bottom w-full h-[var(--header-height)] bg-base flex items-center justify-center fixed left-0 bottom-0`}
+					className={`z-10 bottom w-full h-[var(--header-height)] bg-base flex items-center justify-center fixed left-0 bottom-0`}
 				>
 					<nav className="flex gap-2.5 items-center align-bottom">
 						<ul className="flex">
