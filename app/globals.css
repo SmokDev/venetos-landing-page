@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant in-view ( &:is(.in-view, .in-view *) );
+
 * {
 	box-sizing: border-box;
 }

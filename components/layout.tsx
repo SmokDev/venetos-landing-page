@@ -1,10 +1,12 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
 import Illustration from "@/components/illustration";
 import Footer from "@/components/footer";
-import Link from "next/link";
 
 import { Lenis, useLenis } from "lenis/react";
+import { useInView } from "react-intersection-observer";
 
 function HeaderLink({
 	children,
@@ -14,17 +16,39 @@ function HeaderLink({
 	to: string;
 }) {
 	const lenis = useLenis();
+	const [target, setTarget] = useState<Element | null>(null);
+	const { ref, inView } = useInView({
+		rootMargin: "-50% 0px -50% 0px",
+	});
+
+	// Buscar el elemento destino por su id al montar
+	useEffect(() => {
+		const el = document.querySelector(to);
+		if (el) {
+			setTarget(el);
+		}
+	}, [to]);
+
+	// Cuando tenemos el target, le asignamos el ref
+	useEffect(() => {
+		if (target) {
+			ref(target);
+		}
+	}, [target, ref]);
 
 	function handleClick(e: React.MouseEvent) {
 		e.preventDefault();
 		if (lenis) {
-			lenis.scrollTo(to, { offset: -80 }); // Ajusta el offset según la altura de tu header
+			lenis.scrollTo(to, { offset: -70 });
 		}
 	}
+
 	return (
 		<a
 			onClick={handleClick}
-			className="cursor-pointer hover:bg-accent hover:text-accent-foreground px-7 h-[var(--header-height)] flex items-center uppercase font-bold text-sm"
+			className={`${
+				inView ? "in-view" : ""
+			} cursor-pointer in-view:bg-accent in-view:text-accent-foreground hover:bg-accent hover:text-accent-foreground px-7 h-[var(--header-height)] flex items-center uppercase font-bold text-sm`}
 		>
 			{children}
 		</a>
