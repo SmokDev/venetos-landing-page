@@ -48,9 +48,11 @@ function HeaderLink({
 			onClick={handleClick}
 			className={`${
 				inView ? "in-view" : ""
-			} cursor-pointer in-view:bg-accent in-view:text-accent-foreground hover:bg-accent hover:text-accent-foreground px-7 h-[var(--header-height)] flex items-center uppercase font-bold text-sm`}
+			} group relative cursor-pointer px-7 h-[var(--header-height)] flex items-center uppercase font-bold text-sm transition-colors 
+			hover:text-accent-foreground`}
 		>
-			{children}
+			<span className="absolute left-0 bottom-0 w-full h-0 z-0 bg-accent group-in-view:h-2 group-hover:group-in-view:h-full group-hover:h-full transition-height duration-250 group-in-view:group-hover:duration-250 group-in-view:duration-500"></span>
+			<span className="z-0">{children}</span>
 		</a>
 	);
 }
@@ -90,7 +92,7 @@ export default function Layout({ links, children }: LayoutProps) {
 				<header
 					className={`z-10 bottom w-full h-[var(--header-height)] bg-base flex items-center justify-center fixed left-0 bottom-0`}
 				>
-					<nav className="flex gap-2.5 items-center align-bottom">
+					<nav className="flex gap-5 items-center align-bottom">
 						<ul className="flex">
 							{links.left.map((link) => (
 								<li key={link.to}>
