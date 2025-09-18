@@ -4,7 +4,7 @@ import Illustration from "@/components/illustration";
 import Footer from "@/components/footer";
 import Link from "next/link";
 
-import { Lenis } from "lenis/react";
+import { Lenis, useLenis } from "lenis/react";
 
 function HeaderLink({
 	children,
@@ -13,13 +13,21 @@ function HeaderLink({
 	children: React.ReactNode;
 	to: string;
 }) {
+	const lenis = useLenis();
+
+	function handleClick(e: React.MouseEvent) {
+		e.preventDefault();
+		if (lenis) {
+			lenis.scrollTo(to, { offset: -80 }); // Ajusta el offset según la altura de tu header
+		}
+	}
 	return (
-		<Link
-			href={to}
-			className="hover:bg-accent hover:text-accent-foreground px-7 h-[var(--header-height)] flex items-center uppercase font-bold text-sm"
+		<a
+			onClick={handleClick}
+			className="cursor-pointer hover:bg-accent hover:text-accent-foreground px-7 h-[var(--header-height)] flex items-center uppercase font-bold text-sm"
 		>
 			{children}
-		</Link>
+		</a>
 	);
 }
 

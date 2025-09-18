@@ -32,11 +32,21 @@ export default function HomePage() {
 			<body>
 				<Layout links={links}>
 					<main className="flex flex-col items-center justify-center">
-						<Start />
-						<About />
-						<Menu />
-						<Serv />
-						<Location />
+						<section id="inicio" className="w-full">
+							<Start />
+						</section>
+						<section id="about" className="w-full">
+							<About />
+						</section>
+						<section id="menu" className="w-full">
+							<Menu />
+						</section>
+						<section id="serv" className="w-full">
+							<Serv />
+						</section>
+						<section id="ubicacion" className="w-full">
+							<Location />
+						</section>
 					</main>
 				</Layout>
 			</body>

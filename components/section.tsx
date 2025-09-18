@@ -3,12 +3,12 @@ import Pattern from "./pattern";
 export default function Section(props: React.HTMLAttributes<HTMLDivElement>) {
 	const { className = "", children, ...rest } = props;
 	return (
-		<section
+		<div
 			className={`w-full relative flex flex-col bg-base text-foreground ${className}`}
 			{...rest}
 		>
 			{children}
-		</section>
+		</div>
 	);
 }
 
