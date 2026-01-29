@@ -1,18 +1,26 @@
+"use client";
 import Container from "@/components/container";
 import Title from "@/components/title";
 import { MapPinIcon } from "lucide-react";
 import Section, { SectionDivider } from "@/components/section";
+import { motion } from "motion/react";
 
 export default function Location() {
 	return (
 		<Section className="w-full flex flex-col items-center justify-center oxford">
 			<SectionDivider align="right" />
 			<Container align="center" size="large">
-				<Title isHero>
-					Donde nos
-					<br />
-					<span className="text-accent">ubicamos </span>
-				</Title>
+				<motion.div
+					initial={{ scale: 0.9, opacity: 0 }}
+					whileInView={{ scale: 1, opacity: 1 }}
+					transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
+				>
+					<Title isHero>
+						Donde nos
+						<br />
+						<span className="text-accent">ubicamos </span>
+					</Title>
+				</motion.div>
 				<MapPinIcon className="text-accent" size={60} strokeWidth={1} />
 				<p className="text-xl text-center max-w-xl">
 					Carretera Progreso Industrial, El gavillero (a un costado de la

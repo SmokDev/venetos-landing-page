@@ -29,7 +29,7 @@ export default function HomePage() {
 	};
 	return (
 		<html lang="es">
-			<body>
+			<body className="ocre bg-base text-foreground -z-2 relative">
 				<Layout links={links}>
 					<main className="flex flex-col items-center justify-center">
 						<section id="inicio" className="w-full">
