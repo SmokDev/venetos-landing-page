@@ -47,10 +47,10 @@ export default function Serv() {
 						<div className="flex flex-col justify-center gap-2.5">
 							<p className="text-lg text-center">Encuentranos en:</p>
 							<div className="flex justify-center gap-5">
-								<Button to="" className="w-50 oxford bg-base">
+								<Button to="" className="w-50">
 									Rappi
 								</Button>
-								<Button to="" className="w-50 oxford bg-base">
+								<Button to="" className="w-50">
 									Uber eats
 								</Button>
 							</div>
