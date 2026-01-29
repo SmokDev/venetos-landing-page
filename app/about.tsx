@@ -9,6 +9,7 @@ import { useRef } from "react";
 
 import { motion, useScroll, useTransform } from "motion/react";
 import { Play } from "lucide-react";
+import { IconButton } from "@/components/button";
 
 export default function About() {
 	const image = useRef(null);
@@ -91,13 +92,13 @@ export default function About() {
 								className="relative w-full h-auto"
 							>
 								<div className="absolute inset-0 flex items-center justify-center z-10 ">
-									<button
-										type="button"
-										aria-label="Reproducir video"
-										className="w-30 h-30 rounded-full oxford cursor-pointer bg-base text-foreground flex items-center justify-center shadow-md"
-									>
-										<Play size={60} />
-									</button>
+									<IconButton
+										to="#video-about"
+										icon={Play}
+										ariaLabel="Reproducir video"
+										className="bg-base oxford"
+										size="xl"
+									/>
 								</div>
 								<Image
 									src="/venetos-peperoni-top-pizza.webp"
