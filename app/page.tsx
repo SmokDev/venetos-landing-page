@@ -1,4 +1,5 @@
 import Layout from "@/components/layout";
+import PageLoader from "@/components/page-loader";
 
 import About from "./about";
 import Menu from "./menu";
@@ -30,6 +31,7 @@ export default function HomePage() {
 	return (
 		<html lang="es">
 			<body className="ocre bg-base text-foreground -z-2 relative">
+				<PageLoader />
 				<Layout links={links}>
 					<main className="flex flex-col items-center justify-center">
 						<section id="inicio" className="w-full">
